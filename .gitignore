@@ -1,0 +1,10 @@
+cpp/build/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+data/
+runs/
+results/*
+!results/synthetic/
+results/synthetic/*.npz
